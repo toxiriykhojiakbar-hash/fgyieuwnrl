@@ -1,0 +1,44 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+body{
+    background-color: red;
+}
+.box{
+    width: 200px;
+    height: 200px;
+    transform: translate(0 ,0);
+    background-color: black;
+    border: 2px solid white;
+    animation: karobka;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+    animation-timing-function: ease-in-out;
+    
+}
+.wrapper{
+    display: flex;
+    justify-content: center;
+}
+@keyframes karobka{
+     0%{
+        transform: translate(0 ,0);
+    }
+    25%{
+        transform: translate(500px , 0);
+    }
+    50%{
+        transform: translate(500px , 500px); 
+        border-radius: 50%;
+    }
+    70%{
+        transform: translate(0, 500px);
+    }
+    100%{
+        transform: translate(0, 0);
+    }
+}
